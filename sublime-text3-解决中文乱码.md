@@ -3,9 +3,7 @@
 
 打开SublimeText3软件-Preferences-PackageControl，输入：install package，会出现Install Package选项，选中。
 
-![PackageControl输入](https://pics7.baidu.com/feed/ac6eddc451da81cb2bee97ee1256b610092431ba.jpeg?token=323c1d10c13cbda216777c20091b7c09)
 稍等一会儿，会弹出输入框，输入：convert，会出现ConvertToUTF8选项，选中安装即可。
-![搜索convertUTF8](https://pics7.baidu.com/feed/d000baa1cd11728b5ceabc8e88cca5c8c2fd2c08.jpeg?token=a102f0b404296fc3484e9a98820d46d8)
 
 2、安装完成
 
